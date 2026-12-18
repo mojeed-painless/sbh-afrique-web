@@ -1,0 +1,23 @@
+:root {
+  --color-azure: #1ca8e2;
+  --color-azure-dark: #1486b8;
+  --color-azure-tint: #ebf7fc;
+  --color-navy: #0b1524;
+  --color-navy-soft: #132238;
+  --color-gold: #b89352;
+  --color-gold-tint: #f8f3ea;
+  --color-bg: #ffffff;
+  --color-surface: #f7f9fb;
+  --color-border: #e3e8ee;
+  --color-text: #0b1524;
+  --color-text-muted: #526071;
+  --color-text-light: #cbd5e1;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

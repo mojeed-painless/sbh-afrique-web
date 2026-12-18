@@ -1,0 +1,13 @@
+.escrow { padding:96px 0; background:var(--color-navy); color:#fff; }
+.escrow__header { max-width:680px; margin-bottom:56px; }
+.escrow__label {
+  display:inline-block; font-size:.75rem; font-weight:700; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--color-azure); margin-bottom:14px;
+}
+.escrow__title { font-family:var(--font-serif); font-size:clamp(2.1rem,4vw,3.2rem); font-weight:400; line-height:1.1; }
+.escrow__steps { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+.escrow__step { border-top:1px solid rgba(255,255,255,.18); padding-top:24px; }
+.escrow__step-num { font-family:var(--font-serif); font-size:1.6rem; color:var(--color-gold); display:block; margin-bottom:12px; }
+.escrow__step-title { font-size:1.15rem; font-weight:700; margin-bottom:10px; }
+.escrow__step-text { font-size:.94rem; color:var(--color-text-light); }
+@media (max-width:820px) { .escrow__steps { grid-template-columns:1fr; } }
