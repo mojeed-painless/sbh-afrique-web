@@ -4,8 +4,6 @@
     <strong style="font-size: 1.15rem; vertical-align: middle;">Shittu Business Hub</strong>
   </div>
 
-# SBH Afrique
-
 **Real-economy growth, powered by ethical digital finance.**
 
 A polished Vite + React landing page for Shittu Business Hub Ltd and the CH₂ Islamic fintech platform.
